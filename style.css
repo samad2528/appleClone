@@ -46,3 +46,6 @@ body {
 .navbar-light .navbar-toggler-icon {
   background-image: url("../images/icons/humberger.png");
 }
+.bg-iphone-11 {
+  background: url("../images/home/iphone11-bg.jpg") center/cover no-repeat;
+}
